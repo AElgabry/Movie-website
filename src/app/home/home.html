@@ -1,0 +1,14 @@
+<section>
+    <h1 class="text-[60px] text-center font-bold">Trending</h1>
+    <div class="parent grid grid-cols-4">
+     @for(alls of all; track $index) 
+        {
+        <div class="child p-2 shadow">
+            <img [src]="'https://image.tmdb.org/t/p/w500/'+alls.poster_path" alt={{alls.title}} class="w-full ">
+            <h1 class="text-center  text-[25px] font-bold">Title: {{alls.name}}  {{alls.title}}</h1>
+            <p class="text-left line-clamp-3 px-2 "><span class="font-bold">Descritpion:</span> {{alls.overview}}</p>
+            <p><span class="font-bold px-2 ">Type:</span> {{alls.media_type}}</p>
+        </div>
+        }
+    </div>
+</section>
